@@ -1,0 +1,13 @@
+{
+  "name": "modidrive-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node init && node server.js",
+    "start": "node init && node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
